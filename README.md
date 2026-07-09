@@ -17,7 +17,6 @@ Core system for the interpret package.
 
 https://github.com/interpretml/interpret
 
-
 Current build status
 ====================
 
